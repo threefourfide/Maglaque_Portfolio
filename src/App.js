@@ -56,7 +56,7 @@ function App() {
       </div>
 
       <div class="box4">
-        <img src="/ok.jpg"/>
+        <img src="/ok.jpg" alt="profilepic"/>
         <div class="nname">
           <p>NICKNAME:</p>
         </div>
