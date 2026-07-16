@@ -1,5 +1,5 @@
 import './App.css';
-import React, { Component } from 'react';
+import React from 'react';
 import "@fontsource/poppins";
 import "@fontsource/poppins/400.css"; 
 import "@fontsource/poppins/400-italic.css"; 
@@ -56,7 +56,7 @@ function App() {
       </div>
 
       <div class="box4">
-        <img src="/img/ok.jpg"/>
+        <img src="/ok.jpg"/>
         <div class="nname">
           <p>NICKNAME:</p>
         </div>
